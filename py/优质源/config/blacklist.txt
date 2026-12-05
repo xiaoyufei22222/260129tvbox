@@ -48,3 +48,7 @@ l.cztvcloud.com
 mursor.ottiptv.cc
 zjtv-wshls.homecdn.com
 hlscdn.liangtv.cn
+183.129.255.66
+stream.hrbtv.net
+1yp7hc5p.live.sxmty.com
+173.208.212.130
