@@ -52,3 +52,6 @@ hlscdn.liangtv.cn
 stream.hrbtv.net
 1yp7hc5p.live.sxmty.com
 173.208.212.130
+lbyzztfe.live.sxmty.com
+101.66.199.40
+fuxin.yunjifei.top
