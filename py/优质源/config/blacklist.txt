@@ -21,3 +21,9 @@ m3u8.channel.dzsm.com
 3gvod.zjgonline.com.cn
 112.123.243.37
 live.shaoxing.com.cn
+222.134.245.16
+tpc.x3322.net
+l.cztvcloud.com
+183.223.157.33
+116.77.33.98
+live.metshop.top
