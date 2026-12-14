@@ -33,3 +33,7 @@ cm-wshls.homecdn.com
 stream.hrbtv.net
 iptv.raind.fun
 zjtv-wshls.homecdn.com
+112.27.5.218
+101.66.198.48
+117.146.74.202
+hzcm-live.media.hugd.com
