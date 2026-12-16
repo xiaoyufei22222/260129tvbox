@@ -47,3 +47,6 @@ bp-resource-dfl.bestv.cn
 120.211.62.180
 222.179.42.129
 live.wjyanghu.com
+epg.pw
+113.90.154.189
+222.89.19.16
