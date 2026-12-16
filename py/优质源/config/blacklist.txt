@@ -43,3 +43,7 @@ ali-vl.cztv.com
 8.137.121.66
 116.237.170.51
 107.150.60.122
+bp-resource-dfl.bestv.cn
+120.211.62.180
+222.179.42.129
+live.wjyanghu.com
