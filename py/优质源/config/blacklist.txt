@@ -30,3 +30,4 @@ zjtv-wshls.homecdn.com
 222.89.19.39
 live.shaoxing.com.cn
 120.238.84.45
+ali-vl.cztv.com
