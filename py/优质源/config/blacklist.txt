@@ -47,3 +47,7 @@ d1t.alwaysdata.net
 m3u8channel.ganzitv.com
 218.13.170.98
 116.77.33.98
+221.7.175.154
+14.145.187.183
+l2fpdktp.live.sxmty.com
+206.187.210.30
