@@ -46,3 +46,4 @@ d1t.alwaysdata.net
 120.237.39.10
 m3u8channel.ganzitv.com
 218.13.170.98
+116.77.33.98
