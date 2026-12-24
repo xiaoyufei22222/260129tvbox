@@ -51,3 +51,6 @@ m3u8channel.ganzitv.com
 14.145.187.183
 l2fpdktp.live.sxmty.com
 206.187.210.30
+epg.pw
+119.39.9.8
+58.56.162.102
