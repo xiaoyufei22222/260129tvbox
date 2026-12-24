@@ -54,3 +54,5 @@ l2fpdktp.live.sxmty.com
 epg.pw
 119.39.9.8
 58.56.162.102
+114.241.110.52
+live.metshop.top
