@@ -54,3 +54,5 @@ epg.pw
 jrlive.jrntv.com
 live.wjyanghu.com
 139.213.240.6
+ali-m-l.cztv.com
+183.129.255.66
