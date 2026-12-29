@@ -50,3 +50,7 @@ hzcm-live.media.hugd.com
 114.254.95.167
 113.90.154.189
 104.152.209.49
+epg.pw
+jrlive.jrntv.com
+live.wjyanghu.com
+139.213.240.6
