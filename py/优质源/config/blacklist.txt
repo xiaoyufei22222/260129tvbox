@@ -68,3 +68,4 @@ live1.gatv.com.cn
 58.54.146.106
 122.136.195.178
 183.144.75.115
+newcntv.qcloudcdn.com
