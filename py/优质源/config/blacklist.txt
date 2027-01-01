@@ -29,3 +29,7 @@ ali-vl.cztv.com
 61.138.99.166
 live.jinchuanrmt.com
 45.192.97.170
+bp-resource-dfl.bestv.cn
+198.204.228.26
+cm-wshls.homecdn.com
+124.228.160.201
